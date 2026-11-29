@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: The Amazon is the world's largest river, 3,890 miles (6,259 km) long.
+⚡<!-- FUNFACT --> Fun fact: The ant always falls over on its right side when intoxicated.
 
 </div>
 
