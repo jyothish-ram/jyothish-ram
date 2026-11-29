@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: The average human will shed 40 pounds of skin in a lifetime.
+⚡<!-- FUNFACT --> Fun fact: The Amazon is the world's largest river, 3,890 miles (6,259 km) long.
 
 </div>
 
