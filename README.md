@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: The ant always falls over on its right side when intoxicated.
+⚡<!-- FUNFACT --> Fun fact: The catfish has the most taste buds of all animals, having over 27,000 of them.
 
 </div>
 
