@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: A lion in the wild usually makes no more than 20 kills a year.
+⚡<!-- FUNFACT --> Fun fact: John Lennon’s first girlfriend was named Thelma Pickles.
 
 </div>
 
