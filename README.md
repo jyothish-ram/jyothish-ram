@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Hot water is heavier than cold.
+⚡<!-- FUNFACT --> Fun fact: The Automated Teller Machine (ATM) was introduced in England in 1965.
 
 </div>
 
