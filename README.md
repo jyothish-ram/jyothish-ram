@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: The Automated Teller Machine (ATM) was introduced in England in 1965.
+⚡<!-- FUNFACT --> Fun fact: If we had the same mortality rate now as in 1900, more than half the people in the world today would not be alive.
 
 </div>
 
