@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Humphrey Bogart NEVER said “Play it again, Sam” in Casablanca
+⚡<!-- FUNFACT --> Fun fact: Bullet proof vests, fire escapes, windshield wipers, and laser printers were all invented by women
 
 </div>
 
