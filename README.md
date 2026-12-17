@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: John Adams, Thomas Jefferson, and James Monroe died on July 4th.
+⚡<!-- FUNFACT --> Fun fact: Average number of people airborne over the US any given hour: 61,000.
 
 </div>
 
