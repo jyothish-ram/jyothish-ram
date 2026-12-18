@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Average number of people airborne over the US any given hour: 61,000.
+⚡<!-- FUNFACT --> Fun fact: Eskimos have over 15 words for the English word of 'Snow'
 
 </div>
 
