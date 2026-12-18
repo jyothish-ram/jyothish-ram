@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Eskimos have over 15 words for the English word of 'Snow'
+⚡<!-- FUNFACT --> Fun fact: I is the most spoken word in the English language
 
 </div>
 
