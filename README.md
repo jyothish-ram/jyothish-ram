@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: I is the most spoken word in the English language
+⚡<!-- FUNFACT --> Fun fact: Mexico City sinks about 10 inches a year
 
 </div>
 
