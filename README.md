@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Honey is the only food that does not spoil.
+⚡<!-- FUNFACT --> Fun fact: The penguin is the only bird that can’t fly but can swim.
 
 </div>
 
