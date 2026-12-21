@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Greenland is the largest island in the world.
+⚡<!-- FUNFACT --> Fun fact: A Czech man, Jan Honza Zampa, holds the record for drinking one liter of beer in 4.11 seconds.
 
 </div>
 
