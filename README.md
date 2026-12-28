@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: Bats always turn left when exiting a cave
+⚡<!-- FUNFACT --> Fun fact: One in ten people live on an island.
 
 </div>
 
