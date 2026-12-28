@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: One in ten people live on an island.
+⚡<!-- FUNFACT --> Fun fact: The youngest pope ever was 11 years old.
 
 </div>
 
