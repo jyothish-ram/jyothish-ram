@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: The youngest pope ever was 11 years old.
+⚡<!-- FUNFACT --> Fun fact: In Miconesia, coins are 12 feet across.
 
 </div>
 
