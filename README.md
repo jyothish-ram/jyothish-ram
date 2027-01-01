@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 
 📫 Check out my [PortFolio](https://jyothish-ram.me)
 
-⚡<!-- FUNFACT --> Fun fact: 100% of lottery winners do gain weight
+⚡<!-- FUNFACT --> Fun fact: There are more than 10 million bricks in the Empire State Building!
 
 </div>
 
